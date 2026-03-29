@@ -124,8 +124,6 @@ useEffect(() => {
 };
 
 const styles = StyleSheet.create({
-  // Copy phần styles của container, card, aqiCard, metricRow... từ file cũ của bạn dán vào đây
-  // XÓA PHẦN STYLES CỦA BIỂU ĐỒ VÌ ĐÃ CHUYỂN SANG COMPONENT BÊN KIA
   container: { flex: 1, backgroundColor: '#f5f5f5' },
   scrollContent: { padding: 15 },
   card: { backgroundColor: '#fff', borderRadius: 15, padding: 15, marginBottom: 15, shadowColor: '#000', shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.1, shadowRadius: 4, elevation: 3 },
