@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "304537062707",
+    "firebase_url": "https://air-quality-cffb8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "air-quality-cffb8",
+    "storage_bucket": "air-quality-cffb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304537062707:android:8d190dc8ec7dfe8d8f4246",
+        "android_client_info": {
+          "package_name": "com.measuringaqi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2UlB5zpIHMkeO8TJG98OHhbMXUBrZwIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

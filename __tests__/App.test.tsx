@@ -3,11 +3,12 @@
  */
 
 import React from 'react';
-import ReactTestRenderer from 'react-test-renderer';
+import { render } from '@testing-library/react-native';
 import App from '../App';
 
-test('renders correctly', async () => {
-  await ReactTestRenderer.act(() => {
-    ReactTestRenderer.create(<App />);
-  });
+jest.mock('react-native-vector-icons/Ionicons', () => 'Icon');
+
+test('renders correctly', () => {
+  const { toJSON } = render(<App />);
+  expect(toJSON()).toMatchSnapshot();
 });

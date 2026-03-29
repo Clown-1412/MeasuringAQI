@@ -1,0 +1,1153 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<RNCSafeAreaProvider
+  onInsetsChange={[Function]}
+  onLayout={[Function]}
+  style={
+    [
+      {
+        "flex": 1,
+      },
+      {
+        "flexDirection": "column",
+      },
+    ]
+  }
+>
+  <RNSScreenNavigationContainer
+    style={
+      {
+        "flex": 1,
+        "overflow": "hidden",
+      }
+    }
+  >
+    <RNSScreen
+      activityState={2}
+      androidResetScreenShadowStateOnOrientationChangeEnabled={true}
+      collapsable={false}
+      fullScreenSwipeEnabled="undefined"
+      gestureResponseDistance={
+        {
+          "bottom": -1,
+          "end": -1,
+          "start": -1,
+          "top": -1,
+        }
+      }
+      ios26AllowInteractionsDuringTransition={true}
+      onGestureCancel={[Function]}
+      sheetAllowedDetents={
+        [
+          1,
+        ]
+      }
+      sheetCornerRadius={-1}
+      sheetDefaultResizeAnimationEnabled={true}
+      sheetElevation={24}
+      sheetExpandsWhenScrolledToEdge={true}
+      sheetGrabberVisible={false}
+      sheetInitialDetent={0}
+      sheetLargestUndimmedDetent={-1}
+      sheetShouldOverflowTopInset={false}
+      style={
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": undefined,
+        }
+      }
+      synchronousShadowStateUpdatesEnabled={false}
+    >
+      <View
+        aria-hidden={false}
+        collapsable={false}
+        style={
+          {
+            "backgroundColor": "rgb(242, 242, 242)",
+            "flex": 1,
+          }
+        }
+      >
+        <View
+          onLayout={[Function]}
+          pointerEvents="box-none"
+          style={
+            [
+              {
+                "zIndex": 1,
+              },
+              null,
+            ]
+          }
+        >
+          <View
+            collapsable={false}
+            pointerEvents="box-none"
+            style={
+              {
+                "height": 44,
+                "maxHeight": undefined,
+                "minHeight": undefined,
+                "opacity": undefined,
+                "transform": undefined,
+              }
+            }
+          >
+            <View
+              collapsable={false}
+              pointerEvents="box-none"
+              style={
+                {
+                  "bottom": 0,
+                  "left": 0,
+                  "position": "absolute",
+                  "right": 0,
+                  "top": 0,
+                }
+              }
+            >
+              <View
+                collapsable={false}
+                pointerEvents="auto"
+                style={
+                  {
+                    "backgroundColor": "rgb(255, 255, 255)",
+                    "borderBottomColor": "rgb(216, 216, 216)",
+                    "flex": 1,
+                    "shadowColor": "rgba(0, 0, 0, 1)",
+                    "shadowOffset": {
+                      "height": 0.5,
+                      "width": 0,
+                    },
+                    "shadowOpacity": 0.3,
+                    "shadowRadius": 0,
+                  }
+                }
+              />
+            </View>
+            <View
+              pointerEvents="none"
+              style={
+                {
+                  "height": 0,
+                }
+              }
+            />
+            <View
+              pointerEvents="box-none"
+              style={
+                [
+                  {
+                    "alignItems": "stretch",
+                    "flex": 1,
+                    "flexDirection": "row",
+                  },
+                  {
+                    "marginHorizontal": 5,
+                  },
+                ]
+              }
+            >
+              <View
+                collapsable={false}
+                pointerEvents="box-none"
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexBasis": 0,
+                    "flexDirection": "row",
+                    "flexGrow": 1,
+                    "justifyContent": "flex-start",
+                    "marginStart": 0,
+                  }
+                }
+              />
+              <View
+                collapsable={false}
+                pointerEvents="box-none"
+                style={
+                  {
+                    "justifyContent": "center",
+                    "marginHorizontal": 16,
+                    "maxWidth": 718,
+                  }
+                }
+              >
+                <Text
+                  aria-level="1"
+                  collapsable={false}
+                  numberOfLines={1}
+                  onLayout={[Function]}
+                  role="heading"
+                  style={
+                    {
+                      "color": "rgb(28, 28, 30)",
+                      "fontFamily": "System",
+                      "fontSize": 17,
+                      "fontWeight": "600",
+                    }
+                  }
+                >
+                  Không khí
+                </Text>
+              </View>
+              <View
+                collapsable={false}
+                pointerEvents="box-none"
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexBasis": 0,
+                    "flexDirection": "row",
+                    "flexGrow": 1,
+                    "justifyContent": "flex-end",
+                    "marginEnd": 0,
+                  }
+                }
+              />
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flex": 1,
+            }
+          }
+        >
+          <RNCSafeAreaView
+            edges={
+              {
+                "bottom": "additive",
+                "left": "additive",
+                "right": "additive",
+                "top": "additive",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FAFAFA",
+                "flex": 1,
+              }
+            }
+          >
+            <RCTScrollView
+              contentContainerStyle={
+                {
+                  "padding": 16,
+                }
+              }
+            >
+              <View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "flexDirection": "row",
+                      "marginBottom": 20,
+                    }
+                  }
+                >
+                  <Icon
+                    color="gray"
+                    name="home-outline"
+                    size={24}
+                  />
+                  <Text
+                    style={
+                      {
+                        "color": "gray",
+                        "fontSize": 18,
+                        "fontWeight": "600",
+                        "marginLeft": 8,
+                      }
+                    }
+                  >
+                    Indoor
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "#A8D066",
+                      "borderRadius": 16,
+                      "flexDirection": "row",
+                      "justifyContent": "space-between",
+                      "marginBottom": 20,
+                      "padding": 20,
+                    }
+                  }
+                >
+                  <Icon
+                    color="black"
+                    name="happy-outline"
+                    size={40}
+                  />
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                      }
+                    }
+                  >
+                    <Text
+                      style={
+                        {
+                          "color": "black",
+                          "fontSize": 48,
+                          "fontWeight": "bold",
+                        }
+                      }
+                    >
+                      12
+                    </Text>
+                    <Text
+                      style={
+                        {
+                          "color": "black",
+                          "fontSize": 16,
+                        }
+                      }
+                    >
+                      US AQI
+                    </Text>
+                  </View>
+                  <Text
+                    style={
+                      {
+                        "color": "black",
+                        "fontSize": 18,
+                        "fontWeight": "600",
+                      }
+                    }
+                  >
+                    Good
+                  </Text>
+                </View>
+                <View
+                  style={
+                    {
+                      "backgroundColor": "white",
+                      "borderRadius": 16,
+                      "padding": 16,
+                    }
+                  }
+                >
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "flexWrap": "wrap",
+                        "justifyContent": "space-between",
+                        "marginBottom": 20,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-start",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "color": "gray",
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        PM2.5 µg/m³
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-end",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        Good 3.2
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "backgroundColor": "#E0E0E0",
+                          "borderRadius": 2,
+                          "height": 4,
+                          "marginTop": 8,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <View
+                        style={
+                          [
+                            {
+                              "borderRadius": 2,
+                              "height": 4,
+                            },
+                            {
+                              "backgroundColor": "#A8D066",
+                              "width": "10%",
+                            },
+                          ]
+                        }
+                      />
+                    </View>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "flexWrap": "wrap",
+                        "justifyContent": "space-between",
+                        "marginBottom": 20,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-start",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "color": "gray",
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        CO2 ppm
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-end",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        Moderate 705
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "backgroundColor": "#E0E0E0",
+                          "borderRadius": 2,
+                          "height": 4,
+                          "marginTop": 8,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <View
+                        style={
+                          [
+                            {
+                              "borderRadius": 2,
+                              "height": 4,
+                            },
+                            {
+                              "backgroundColor": "#FFB74D",
+                              "width": "30%",
+                            },
+                          ]
+                        }
+                      />
+                    </View>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "flexWrap": "wrap",
+                        "justifyContent": "space-between",
+                        "marginBottom": 20,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-start",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "color": "gray",
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        Temperature °C
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-end",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        24.3°
+                      </Text>
+                    </View>
+                  </View>
+                  <View
+                    style={
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "flexWrap": "wrap",
+                        "justifyContent": "space-between",
+                        "marginBottom": 20,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-start",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "color": "gray",
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        Humidity
+                      </Text>
+                    </View>
+                    <View
+                      style={
+                        {
+                          "alignItems": "flex-end",
+                          "flex": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        style={
+                          {
+                            "fontSize": 16,
+                          }
+                        }
+                      >
+                        32%
+                      </Text>
+                    </View>
+                  </View>
+                </View>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "marginTop": 20,
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      {
+                        "color": "gray",
+                        "fontSize": 14,
+                      }
+                    }
+                  >
+                    11:37
+                  </Text>
+                </View>
+              </View>
+            </RCTScrollView>
+          </RNCSafeAreaView>
+        </View>
+      </View>
+    </RNSScreen>
+  </RNSScreenNavigationContainer>
+  <View
+    collapsable={false}
+    onLayout={[Function]}
+    pointerEvents="auto"
+    style={
+      {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderColor": "rgb(216, 216, 216)",
+        "borderTopWidth": 0.5,
+        "bottom": 0,
+        "elevation": 8,
+        "end": 0,
+        "height": 49,
+        "paddingBottom": 0,
+        "paddingHorizontal": 0,
+        "paddingTop": 0,
+        "position": undefined,
+        "start": 0,
+        "transform": [
+          {
+            "translateY": 0,
+          },
+        ],
+      }
+    }
+  >
+    <View
+      pointerEvents="none"
+      style={
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        }
+      }
+    />
+    <View
+      role="tablist"
+      style={
+        {
+          "flex": 1,
+          "flexDirection": "row",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 0,
+              "overflow": "visible",
+            },
+            [
+              {
+                "flex": 1,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          accessibilityLabel="Không khí, tab, 1 of 3"
+          accessibilityLargeContentTitle="Không khí"
+          accessibilityShowsLargeContentViewer={true}
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": true,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          href="/Dashboard"
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          role="button"
+          style={
+            {
+              "alignItems": "center",
+              "backgroundColor": "transparent",
+              "borderCurve": "continuous",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "flex": 1,
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+              "opacity": 1,
+              "padding": 5,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "height": 28,
+                  "width": 31,
+                },
+                undefined,
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "minWidth": 25,
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="#2ecc71"
+                name="leaf"
+                size={25}
+              />
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "opacity": 0,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="gray"
+                name="leaf-outline"
+                size={25}
+              />
+            </View>
+          </View>
+          <Text
+            numberOfLines={1}
+            style={
+              [
+                {
+                  "color": "rgb(28, 28, 30)",
+                },
+                {
+                  "fontFamily": "System",
+                  "fontWeight": "400",
+                },
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "textAlign": "center",
+                  },
+                  {
+                    "color": "#2ecc71",
+                  },
+                  [
+                    {
+                      "fontSize": 10,
+                    },
+                    {
+                      "fontFamily": "System",
+                      "fontWeight": "500",
+                    },
+                    undefined,
+                  ],
+                ],
+              ]
+            }
+          >
+            Không khí
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "borderRadius": 0,
+              "overflow": "visible",
+            },
+            [
+              {
+                "flex": 1,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          accessibilityLabel="Lịch sử, tab, 2 of 3"
+          accessibilityLargeContentTitle="Lịch sử"
+          accessibilityShowsLargeContentViewer={true}
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": false,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          href="/History"
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          role="button"
+          style={
+            {
+              "alignItems": "center",
+              "backgroundColor": "transparent",
+              "borderCurve": "continuous",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "flex": 1,
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+              "opacity": 1,
+              "padding": 5,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "height": 28,
+                  "width": 31,
+                },
+                undefined,
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "minWidth": 25,
+                    "opacity": 0,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="#2ecc71"
+                name="stats-chart"
+                size={25}
+              />
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="gray"
+                name="stats-chart-outline"
+                size={25}
+              />
+            </View>
+          </View>
+          <Text
+            numberOfLines={1}
+            style={
+              [
+                {
+                  "color": "rgb(28, 28, 30)",
+                },
+                {
+                  "fontFamily": "System",
+                  "fontWeight": "400",
+                },
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "textAlign": "center",
+                  },
+                  {
+                    "color": "gray",
+                  },
+                  [
+                    {
+                      "fontSize": 10,
+                    },
+                    {
+                      "fontFamily": "System",
+                      "fontWeight": "500",
+                    },
+                    undefined,
+                  ],
+                ],
+              ]
+            }
+          >
+            Lịch sử
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "borderRadius": 0,
+              "overflow": "visible",
+            },
+            [
+              {
+                "flex": 1,
+              },
+              undefined,
+            ],
+          ]
+        }
+      >
+        <View
+          accessibilityLabel="Cài đặt, tab, 3 of 3"
+          accessibilityLargeContentTitle="Cài đặt"
+          accessibilityShowsLargeContentViewer={true}
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": false,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          href="/Settings"
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          role="button"
+          style={
+            {
+              "alignItems": "center",
+              "backgroundColor": "transparent",
+              "borderCurve": "continuous",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "flex": 1,
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+              "opacity": 1,
+              "padding": 5,
+            }
+          }
+        >
+          <View
+            style={
+              [
+                {
+                  "height": 28,
+                  "width": 31,
+                },
+                undefined,
+              ]
+            }
+          >
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "minWidth": 25,
+                    "opacity": 0,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="#2ecc71"
+                name="settings"
+                size={25}
+              />
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "absolute",
+                    "width": "100%",
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <Icon
+                color="gray"
+                name="settings-outline"
+                size={25}
+              />
+            </View>
+          </View>
+          <Text
+            numberOfLines={1}
+            style={
+              [
+                {
+                  "color": "rgb(28, 28, 30)",
+                },
+                {
+                  "fontFamily": "System",
+                  "fontWeight": "400",
+                },
+                [
+                  {
+                    "backgroundColor": "transparent",
+                    "textAlign": "center",
+                  },
+                  {
+                    "color": "gray",
+                  },
+                  [
+                    {
+                      "fontSize": 10,
+                    },
+                    {
+                      "fontFamily": "System",
+                      "fontWeight": "500",
+                    },
+                    undefined,
+                  ],
+                ],
+              ]
+            }
+          >
+            Cài đặt
+          </Text>
+        </View>
+      </View>
+    </View>
+  </View>
+</RNCSafeAreaProvider>
+`;
