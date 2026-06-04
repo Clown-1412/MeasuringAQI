@@ -1,38 +1,14 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
-const mockChartData = [
-  { id: 1, height: '30%', color: '#f9d15d', label: '14:00' },
-  { id: 2, height: '40%', color: '#f9d15d' },
-  { id: 3, height: '50%', color: '#f9d15d' },
-  { id: 4, height: '40%', color: '#f49f57', label: '17:00' },
-  { id: 5, height: '60%', color: '#f49f57' },
-  { id: 6, height: '70%', color: '#f0625d' },
-  { id: 7, height: '80%', color: '#f0625d', label: '20:00' },
-  { id: 8, height: '90%', color: '#a25bb8' },
-  { id: 9, height: '100%', color: '#a25bb8' },
-  { id: 10, height: '95%', color: '#a25bb8', label: '23:00' },
-  { id: 11, height: '50%', color: '#b4d473' },
-  { id: 12, height: '55%', color: '#f49f57' },
-  { id: 13, height: '20%', color: '#b4d473', label: '02:00' },
-  { id: 14, height: '50%', color: '#b4d473' },
-  { id: 15, height: '85%', color: '#a25bb8' },
-  { id: 16, height: '90%', color: '#a25bb8', label: '05:00' },
-  { id: 17, height: '70%', color: '#f0625d' },
-  { id: 18, height: '65%', color: '#f0625d' },
-  { id: 19, height: '60%', color: '#f0625d', label: '08:00' },
-  { id: 20, height: '55%', color: '#f49f57' },
-  { id: 21, height: '50%', color: '#f49f57' },
-  { id: 22, height: '40%', color: '#b4d473', label: '10:00' },
-  { id: 23, height: '30%', color: '#b4d473' },
-];
 
-const TimelineChart = () => {
+const TimelineChart = ({ chartData }) => {
+  if (!chartData || chartData.length === 0) return null;
   return (
     <View style={styles.card}>
       <View style={styles.chartWrapper}>
         <View style={styles.barsContainer}>
-          {mockChartData.map((item) => (
+          {chartData.map((item) => (
             <View key={`bar-${item.id}`} style={styles.barColumn}>
               <View style={styles.barTrack}>
                 <View style={[styles.barFill, { height: item.height, backgroundColor: item.color }]} />
@@ -44,7 +20,7 @@ const TimelineChart = () => {
         <View style={styles.baseLine} />
 
         <View style={styles.labelsContainer}>
-          {mockChartData.map((item) => (
+          {chartData.map((item) => (
             <View key={`label-${item.id}`} style={styles.barColumn}>
               {item.label ? <View style={styles.tickMark} /> : <View style={styles.tickMarkHidden} />}
               <Text style={styles.xAxisLabel}>
